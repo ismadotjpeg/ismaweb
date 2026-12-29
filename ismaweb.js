@@ -12,8 +12,8 @@ window.addEventListener("load", () => {
             sound.play();
         }
         /*test vite fait*/
-        function playlavid(){
-            var video = document.getElementById('promokesha');
-            video.play();
-        }
-        
+        // function playlavid(){
+        //     var video = document.getElementById('promokesha');
+        //     video.play();
+        // }
+  

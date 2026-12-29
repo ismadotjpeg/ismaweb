@@ -1,19 +1,13 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-PRSRKDRL');</script>
-<!-- End Google Tag Manager -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="./assets/pngs/ismasmileyhd.png">
     <link rel="stylesheet" href="stylefilms.css">
     <link rel="stylesheet" href="stylesheet.css">
-    <script src="ismaweb.js"></script>
+    <script src="ismaweb.js">
+    </script>
     <style>
         @keyframes zipdown{
             0% {transform: translate(0, -100vh);}
@@ -27,10 +21,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <title>films</title>
 </head>
 <body >
-    <!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PRSRKDRL"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
    <div class="loader">
     <div style="background-color: black; display: flex; flex-direction: column; position: absolute; top: 50%; left: 50%; translate: -50% -50%; justify-content: center; align-items: center;">
     <svg xmlns="http://www.w3.org/2000/svg" class="loadericon" width="130px" viewbox="0 0 2454 2454" >
@@ -41,8 +31,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </h2>
 </div>
 </div>
-    <img style="z-index: -1; position: fixed; top: 0; left: 0; min-height: 100%; width: 100%; object-fit: cover; mix-blend-mode: luminosity; opacity: 0.5;" src="./assets/pngs/20 03 09 Chambre obs.png">
-    <header style="animation: zipdown 1.8s cubic-bezier(.02,0,0,1) 1; display: flex; align-items: center; gap: 50px; justify-content: center;">
+    
+<img style="z-index: -1; position: fixed; top: 0; left: 0; min-height: 100%; width: 100%; object-fit: cover; mix-blend-mode: luminosity; opacity: 0.5;" src="./assets/pngs/20 03 09 Chambre obs.jpg">
+
+<header style="animation: zipdown 1.8s cubic-bezier(.02,0,0,1) 1; display: flex; align-items: center; gap: 50px; justify-content: center;">
         <a href="./wip.html"> <img src="./assets/gifs/left.gif" style="height: 40px;"> </a>
         <a href="./" title="home"><h1 class="cliquable titreanime" style="text-align: center;">
             <span>F</span>
@@ -54,15 +46,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a href="./wip.html"> <img src="./assets/gifs/right.gif" style="height: 40px;"> </a>
     </header>
 <main >
-<div class="stillcontainer">
-    <div class="desc">
+
+    <div class="stillcontainer">
+        <div class="desc">
     <h2> underdog </h2>
     <p>Documentaire animé retraçant les déboires des artistes indépendants de France, entre la région parisienne et la Bretagne
     </p>
     <p> en cours de réalisation</p>
     </div>
     <img class="stills" id="autoplay" src="./assets/pngs/still_underdog.png">
-    <video autoplay muted loop class="preview" src="./assets/videos/underdog_extract.mp4"></video>
+    <video preload="metadata" loop class="preview" src="./assets/videos/underdog_extract.mp4"></video>
 </div>
     <div class="stillcontainer">
         <div class="desc">
@@ -75,7 +68,7 @@ La réponse en vidéo
         <p>[en cours]</p>
     </div>
     <img class="stills" id="autoplay" src="./assets/pngs/vlcsnap-2026-01-20-22h40m35s641.png">
-    <video autoplay muted loop class="preview" src="./assets/videos/pktufilmesextract.mp4"></video>       
+    <video preload="metadata" muted loop class="preview" src="./assets/videos/pktufilmesextract.mp4"></video>       
     </div>
     <div class="stillcontainer">
         <div class="desc">
@@ -87,7 +80,7 @@ Quatre tiers
         </p>
     </div>
         <img class="stills" id="autoplay" src="./assets/pngs/still_quatre_tiers.png">
-        <video autoplay muted loop class="preview" src="./assets/videos/quatretiersextract.mp4"></video>
+        <video preload="metadata" muted loop class="preview" src="./assets/videos/quatretiersextract.mp4"></video>
     </div>
     <div class="stillcontainer">
         <div class="desc">
@@ -95,7 +88,7 @@ Quatre tiers
         <p>Teaser de mon premier EP, CℳPTℛ★ℳUSIC™ sorti en juin 2024.</p>
         </div>
     <a href="https://youtu.be/RW1BvG0_moc" title="intro 0" target="_blank"><img class="stills" id="autoplay" src="./assets/pngs/still_teaser_cmptr.png"></a>
-    <video autoplay muted loop class="preview" src="./assets/videos/teasercmptrextract.mp4"></video>
+    <video preload="metadata" muted loop class="preview" src="./assets/videos/teasercmptrextract.mp4"></video>
 </div>
 <div class="stillcontainer">
     <div class="desc">
@@ -103,7 +96,7 @@ Quatre tiers
         <p>Clip officiel de la deuxième piste de CℳPTℛ★ℳUSIC™, sorti fin 2024.</p>
         </div>
     <a href="https://youtu.be/cz4lxzrJ_Wg" title="interlude" target="_blank"><img class="stills" id="autoplay" src="./assets/pngs/still_interlude_2.png"></a>
-    <video autoplay muted loop class="preview" src="./assets/videos/interludeextract.mp4"></video>
+    <video height="100%" preload="metadata" muted loop class="preview" src="./assets/videos/interludeextract.mp4"></video>
 
 </div>
 <div class="stillcontainer">
@@ -113,7 +106,7 @@ Quatre tiers
         <p>Je garde de très bons souvenirs de cette expérience, elle m'a permis d'être un peu exposé et rencontrer plein de gens avec qui je suis encore ami aujourd'hui</p>
         </div>
     <a href="https://youtu.be/wqYoGnkEwxM" title="2COOL4CLOUT" target="_blank"><img class="stills" id="autoplay" src="./assets/pngs/still_2cool4clout_02.png"></a>
-    <video autoplay muted loop class="preview" src="./assets/videos/2cool4cloutextract.mp4"></video>
+    <video preload="metadata" muted loop class="preview" src="./assets/videos/2cool4cloutextract.mp4"></video>
 </div> 
 <div class="stillcontainer">
     <div class="desc" >
@@ -121,7 +114,7 @@ Quatre tiers
         <p>Clip officiel du single KE$HA⋆FREESTYLE <p>Les gens on grave dormi sur ce clip mais oklm on va se refaire le prochain sera le bon</p></p>
         </div>
     <a href="https://youtu.be/NyHXuBGwuxA" title="Ke$ha freestyle" target="_blank"><img class="stills" id="autoplay" src="./assets/pngs/still_kesha_freestyle.png">
-    <video autoplay muted loop class="preview" src="./assets/videos/videopromo.mp4"></video>
+    <video preload="metadata" muted loop class="preview" src="./assets/videos/videopromo.mp4"></video>
     </a>
 </div>
 <div class="stillcontainer">
@@ -131,7 +124,7 @@ Quatre tiers
         <p>J'ai peur de ce clip. Ce morceau est tellement cursed, il me prend tellement d'énergie et en même tellement de gens veulent le voir</p>
         </div>
     <img class="stills" id="autoplay" src="./assets/pngs/still_coupa.png">
-    <video autoplay muted loop class="preview" src="./assets/videos/coupeextract.mp4"></video>
+    <video preload="metadata" muted loop class="preview" src="./assets/videos/coupeextract.mp4"></video>
 </div>
 <div class="stillcontainer">
     <div class="desc">
@@ -140,7 +133,7 @@ Quatre tiers
     </p>
     </div>
     <a href="https://youtu.be/T_PNwpgpRyM" title="freestyle sur youtube" target="_blank"><img class="stills" id="autoplay" src="./assets/pngs/still_fff.png"></a>
-    <video autoplay muted loop class="preview" src="./assets/videos/fffextrait.mp4"></video>
+    <video preload="metadata" muted loop class="preview" src="./assets/videos/fffextrait.mp4"></video>
 
 </div>
 <div class="stillcontainer">
@@ -150,7 +143,7 @@ Quatre tiers
     </p>
     </div>
     <a href="https://youtu.be/ZUMjDkh_oRQ" title="worst song ever" target="_blank"><img class="stills" id="autoplay" src="./assets/pngs/clip_worst_song_everv5.00_00_53_08.Still002.png"></a>
-    <video autoplay muted loop class="preview" src="./assets/videos/extrait6.mp4"></video>
+    <video preload="metadata" muted loop class="preview" src="./assets/videos/extrait6.mp4"></video>
 </div>
 </main> 
 <footer style="margin-top: 50px;">
